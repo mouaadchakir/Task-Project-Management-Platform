@@ -1,5 +1,5 @@
 import React, { useState } from 'react';
-import { useNavigate } from 'react-router-dom';
+import { Link, useNavigate } from 'react-router-dom';
 import { register } from '../services/api';
 
 const RegisterPage = () => {
@@ -83,13 +83,21 @@ const RegisterPage = () => {
           </div>
           <div className="flex items-center justify-center">
             <button
-              className="w-full bg-primary hover:bg-primary-dark text-white font-bold py-3 px-4 rounded-lg focus:outline-none focus:shadow-outline transition duration-300"
+              className="w-full bg-primary hover:bg-indigo-700 text-white font-bold py-3 px-4 rounded-lg focus:outline-none focus:shadow-outline transition-all duration-300 transform hover:scale-105"
               type="submit"
             >
               Create Account
             </button>
           </div>
         </form>
+        <p className="text-center text-text-secondary text-sm mt-6">
+          Already have an account?{
+            " "
+          }
+          <Link to="/login" className="font-bold text-primary hover:underline">
+            Sign In
+          </Link>
+        </p>
       </div>
     </div>
   );
